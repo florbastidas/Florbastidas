@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hola soy Flor 👋
 
-<!--
-**florbastidas/Florbastidas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy desarrolladora web en formación, con experiencia en proyectos académicos y personales.
+Trabajo con HTML, CSS, Python y Flask.
 
-Here are some ideas to get you started:
+### Tecnologías
+- HTML5
+- CSS3
+- Python
+- Flask
+- Git y GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Proyectos
+- Florian Store – Proyecto web de tienda de productos de belleza (en desarrollo)
+
+### Enfoque
+Interés en desarrollo web, mejora continua y aprendizaje práctico.
